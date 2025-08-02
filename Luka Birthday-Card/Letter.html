@@ -1,0 +1,167 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Letter</title>
+</head>
+<style>
+	html {
+  scroll-behavior: smooth;
+}
+		body {
+			margin: 0;
+			font-family: TW Cen MT, sans-serif; background-color: lemonchiffon;
+			text-align: center;
+			}
+		
+		 p {
+      font-size: 100px;              /* Schriftgröße */
+      font-weight: bold;            /* Fett */
+      color: black;                   /* Textfarbe */
+	font-family: Times New Roman, sans-serif;
+	  padding-top: 60px
+    }
+
+  .navbar {
+    background-color: #6f90ff;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+  }
+
+  .navbar a {
+    float: right;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+	font-size: 20px;
+  }
+
+  .navbar a:hover {
+    background-color: #6f90ff;
+  }
+		
+.navbar a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-size: 20px;
+  display: inline-block;
+  transition: all 0.3s ease;  /* Animierter Übergang */
+  position: relative;
+}
+
+.navbar a::after {
+  content: "";
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: white;
+  transition: width 0.3s ease, left 0.3s ease;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+.navbar a:hover {
+  background-color: #4f70ff;
+}
+	
+	
+body {
+      
+      background-color: #f9f6f2;
+      margin: 0;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      color: #333;
+    }
+
+    .letter-container {
+      max-width: 600px;
+      background: white;
+      padding: 40px 50px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      line-height: 1.6;
+      position: relative;
+      border: 1px solid #ddd;
+    }
+
+    .letter-header {
+      margin-bottom: 30px;
+      font-style: italic;
+      color: #555;
+    }
+
+    .letter-body {
+      font-size: 18px;
+      white-space: pre-line; /* Damit Zeilenumbrüche im Text erhalten bleiben */
+    }
+
+    .letter-signature {
+      margin-top: 40px;
+      font-weight: bold;
+      font-size: 20px;
+      text-align: right;
+      color: #444;
+    }
+
+    /* Optional: Eine kleine Dekoration wie eine Briefmarke */
+    .stamp {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: #ff6f61;
+      color: white;
+      font-weight: bold;
+      padding: 8px 14px;
+      font-family: Segoe, 'Segoe UI', 'DejaVu Sans', 'Trebuchet MS', Verdana, 'sans-serif'monospace;
+      border-radius: 4px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      user-select: none;
+	}
+.custom-link {
+    color: #face72;     /* Beispiel: orangene Farbe */
+    text-decoration: none; /* Unterstreichung entfernen */
+  }
+
+  /* Optional: Farbe beim Hover ändern */
+  .custom-link:hover {
+    color: #696ECA;
+  }
+	</style>
+<body>
+	<div class="navbar">
+	<a href="Photoalbum.html">PHOTOALBUM</a>
+	<a href="Letter.html">LETTER</a>
+  	<a href="Geburtstagsseite.html">YAY</a>
+
+
+</div>
+	<div class="letter-container">
+    <div class="stamp">BIRTHDAY</div>
+    <div class="letter-header">AUGUST 2, 2025</div>
+    <div class="letter-body">
+	
+	<div class="content" style="text-align: left;">
+  <p style="font-size: 20px; margin-bottom: 10px;">Sehr geehrter LUKA, <br>
+  Eigentlich wollte ich dir das schon früher geben (Mitterweile sind schon zwei drei Monate vergangen lol...) Ich habe versucht dir was besonderes zu schenken und bin dann auf die Idee gekommen dir eine digitale Karte zu &quot;bauen&quot;.	Ich bin wirklich nicht gut in solche Geburtstagskarten zu schreiben, deswegen schreibe ich hier jetzt alles kurz und knapp: Ich bin froh dich kennengelernt zu haben. Du bist so ein guter Mensch, so talentiert und so klug. Ich hoffe du erreichst alles was du erreichen möchtest und wünsche dir alles Gute zum Geburtstag!! (Celine wollte dir auch was schreiben, aber wie du hier siehst oder auch nicht siehst es ist kein Brief hier haha, sie hat mir  kein Brief mehr geschickt, aber sie liebt dich natürlich auch sehr sehr, but she lazy...)</p>
+	</div>
+    <div class="letter-signature">IRIS :)</div>
+  </div>
+</div>
+</body>
+	
+</html>
